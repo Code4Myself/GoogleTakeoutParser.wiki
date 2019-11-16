@@ -1,3 +1,4 @@
 - Data Items
   - [Location History](Location-History)
   - [Search Query](Search-Query)
+  - [Photo](Photo)
