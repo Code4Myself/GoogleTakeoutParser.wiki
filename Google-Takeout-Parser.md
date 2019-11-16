@@ -1,7 +1,5 @@
-# GoogleTakeoutParser
-Java Parser Library for Google Takeout data
-
 ## summary
+- Java Parser Library for Google Takeout data
 - Google provides the *takeout* service to archive and download own data stored through Google services
 - Since takeout data is segmented and is provided in each service respectively, data formats are different
 - Data specifications/definitions are not provided officially. so this package may not support all data contents  
