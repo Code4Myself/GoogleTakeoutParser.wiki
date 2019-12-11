@@ -1,56 +1,56 @@
-Welcome to the GoogleTakeoutParser wiki!
+# Google Takeout data
 
-- How to download your data from Google. 
-  - https://speakerdeck.com/knsg/get-your-data-from-google-at-code-for-myself
+## How to download your data from Google. 
+- https://speakerdeck.com/knsg/get-your-data-from-google-at-code-for-myself
 
-- Data Items
-  - [Android Device Setting](android-device-setting) HTML
-  - [Arts & Culture](arts-and-culture) HTML + CSV
-  - [Blogger](blogger) ATOM + movie + CSVs
-  - [Chrome](chrome) JSON + HTML + CSV
-  - [Classroom](classroom) JSON
-  - [Data Shared for Research](data-shared-for-research) JPG + TXT
-  - [Fit](fit) TCX + CSV
-  - [G Suite marketplace](G-suite-marketplace) JSON
-  - [Google Play](google-play) CSV + HTML + PDF + JSON
-  - [Google Play Game](google-play-game) PNG + HTML + JSON + JPG
-  - [Google Play Store](google-play-store) JSON
-  - [Google Play Books](google-play-books) HTML + JSON
-  - [Google Play Movie](google-play-movie) CSV + JSON
-  - [Google Shopping](google-shopping) JSON + CSV
-  - [Google Cameos](goole-cameos) JSON + JPG + MP4
-  - [Google Photo](google-photo) PNG + JPG + WEBP + MP4 + JSON 
-  - [Google Help Community](google-help-community) CSV + JSON
-  - [Google My Business](google-my-business) JSON
-  - [Google Input](google-input) JSON
-  - [Google Translate](google-translate) TMX + CSV
-  - [Hands Free](hands-free) CSV
-  - [Home](home) JSON
-  - [Keep](keep) HTML + 3GP + AMR
-  - [Saved](saved) CSV
-  - [Search Contribution](search-contribution) JSON
-  - [Textcube](textcube) CSV
-  - [ToDo List](todo-list) JSON
-  - [Youtube](youtube) MP4 + JSON + HTML
-  - [Youtube Gaming](youtube-gaming) PNG
-  - [Calendar](calendar) icalendar
-  - [Crisis Report](crisis-report) CSV
-  - [Group](group) CSV + MBOX
-  - [Street View](street-view) Movie + sensor data
-  - [Drive](drive) any files stored in Drive
-  - [News](news) txt
-  - [Hangout](hangout) JSON
-  - [Hangout Onair](hangout-onair) CSV
-  - [Bookmark](bookmark) HTML
-  - [Profile](profile) JSON + Image
-  - [My Activity](my-activity) HTML + JSON
-  	- [Search Query](search-query)
-  - [My Map](my-map) KMZ
-  - [Map](map) JSON + CSV
-  - [Map MyPlace](myplace) GeoJSON
-  - [Gmail](gmail) MBOX
-  - [Reminder](reminder) HTML
-  - ○[Location History](Location-History) JSON + KML
-  - [Site](site) HTML
-  - [Purchase & book](purchase-and-book) JSON
-  - [Contacts](contacts) vCard + CSV
+## Data Items
+- [Android Device Setting]() HTML
+- [Arts & Culture]() HTML + CSV
+- [Blogger]() ATOM + movie + CSVs
+- [Chrome]() JSON + HTML + CSV
+- [Classroom]() JSON
+- [Data Shared for Research]() JPG + TXT
+- [Fit]() TCX + CSV
+- [G Suite marketplace]() JSON
+- [Google Play]() CSV + HTML + PDF + JSON
+- [Google Play Game]() PNG + HTML + JSON + JPG
+- [Google Play Store]() JSON
+- [Google Play Books]() HTML + JSON
+- [Google Play Movie]() CSV + JSON
+- [Google Shopping]() JSON + CSV
+- [Google Cameos]() JSON + JPG + MP4
+- [Google Photo]() PNG + JPG + WEBP + MP4 + JSON 
+- [Google Help Community]() CSV + JSON
+- [Google My Business]() JSON
+- [Google Input]() JSON
+- [Google Translate]() TMX + CSV
+- [Hands Free]() CSV
+- [Home]() JSON
+- [Keep]() HTML + 3GP + AMR
+- [Saved]() CSV
+- [Search Contribution]() JSON
+- [Textcube]() CSV
+- [ToDo List]() JSON
+- [Youtube]() MP4 + JSON + HTML
+- [Youtube Gaming]() PNG
+- [Calendar]() icalendar
+- [Crisis Report]() CSV
+- [Group]() CSV + MBOX
+- [Street View]() Movie + sensor data
+- [Drive]() any files stored in Drive
+- [News]() txt
+- [Hangout]() JSON
+- [Hangout Onair]() CSV
+- [Bookmark]() HTML
+- [Profile]() JSON + Image
+- [My Activity]() HTML + JSON
+	- [Search Query]()
+- [My Map]() KMZ
+- [Map]() JSON + CSV
+- [Map MyPlace]() GeoJSON
+- [Gmail]() MBOX
+- [Reminder]() HTML
+- [Location History](Location-Hisotry) JSON + KML
+- [Site]() HTML
+- [Purchase & book]() JSON
+- [Contacts]() vCard + CSV
