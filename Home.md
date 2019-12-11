@@ -50,7 +50,7 @@ Welcome to the GoogleTakeoutParser wiki!
   - [Map MyPlace](myplace) GeoJSON
   - [Gmail](gmail) MBOX
   - [Reminder](reminder) HTML
-  - [Location History](Location-History) JSON + KML
+  - ○[Location History](Location-History) JSON + KML
   - [Site](site) HTML
   - [Purchase & book](purchase-and-book) JSON
   - [Contacts](contacts) vCard + CSV
